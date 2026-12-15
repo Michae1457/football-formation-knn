@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Raw tracking data & generated outputs
+Tracking Data/
+Formation Data/
+*.npz
+*.csv
+*.json
+*.zip
+
+# Generated local renders (keep curated showcase assets)
+formation_frame_*.png
+custom_formation.png
+
+# OS & notebook checkpoints
+.DS_Store
+.ipynb_checkpoints/
